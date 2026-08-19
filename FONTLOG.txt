@@ -1,0 +1,23 @@
+FONTLOG for Moxu Mono
+=====================
+
+1.000 - 2026-08-19
+------------------
+
+- Initial public release.
+- Uses Google Sans Code v7.000 static fonts as the primary source.
+- Adds all missing Unicode codepoints from Maple Mono NF CN v7.200.
+- Provides Regular, Bold, Italic, and Bold Italic as four linked static faces.
+- Keeps Google Sans Code glyphs, metrics, GDEF, GPOS, GSUB, and gasp tables.
+- Decomposes Maple supplement glyphs before insertion.
+- Uses 1200-unit Latin cells and 2400-unit fullwidth cells at 2000 UPM.
+- Includes Chinese, Japanese kana, Bopomofo, symbols, and Nerd Font PUA icons.
+- Does not include variable-font tables.
+
+Source projects
+---------------
+
+Google Sans Code: https://github.com/googlefonts/googlesans-code
+Maple Mono: https://github.com/subframe7536/maple-font
+
+Moxu Mono is a modified font family and is not endorsed by either source project.

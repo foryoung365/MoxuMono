@@ -1,5 +1,7 @@
 # 墨序 Mono / Moxu Mono
 
+简体中文 | [English](README_EN.md)
+
 墨序 Mono 是一套面向代码编辑器与终端的中西文等宽字体：Google Sans Code 优先，Maple Mono NF CN 补充中文、假名、注音、符号与 Nerd Font 图标。
 
 ![Moxu Mono preview](documentation/MoxuMono-preview.png)
